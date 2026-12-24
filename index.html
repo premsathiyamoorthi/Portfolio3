@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PREM. — Prem Sathiyamoorthi S. | UI/UX Designer &amp; Web Developer</title>
+  <meta
+    name="description"
+    content="Cinematic personal portfolio of Prem Sathiyamoorthi S. — M.Sc. Computer Science graduate, UI/UX Designer &amp; Web Developer based in Chennai, India."
+  />
+  <meta name="author" content="Prem Sathiyamoorthi S." />
+  <meta name="theme-color" content="#040711" />
+  <meta property="og:title" content="PREM. — Prem Sathiyamoorthi S." />
+  <meta
+    property="og:description"
+    content="Designing Experiences. Building Digital Possibilities. Cinematic UI/UX &amp; Web Developer portfolio."
+  />
+  <meta property="og:type" content="website" />
+
+  <!-- Cinematic Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Cinematic Preloader Curtain (short, skippable) -->
+  <div id="cinematic-intro" class="cinematic-intro" aria-hidden="true">
+    <div class="intro-core">
+      <svg class="intro-emblem" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+        <defs>
+          <linearGradient id="introMetal" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#f2f6ff" />
+            <stop offset="50%" stop-color="#7c8da8" />
+            <stop offset="100%" stop-color="#ff2545" />
+          </linearGradient>
+        </defs>
+        <path
+          d="M32 10 L36 20 L32 28 L28 20 Z M32 28 L39 36 L36 54 L32 48 L28 54 L25 36 Z
+             M27 25 L15 17 L9 7 M37 25 L49 17 L55 7
+             M25 30 L12 27 L4 21 M39 30 L52 27 L60 21
+             M25 35 L11 40 L5 52 M39 35 L53 40 L59 52
+             M27 40 L19 50 L17 60 M37 40 L45 50 L47 60"
+          fill="none"
+          stroke="url(#introMetal)"
+          stroke-width="2.2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+        <circle cx="30" cy="21" r="1.4" fill="#ff2545" />
+        <circle cx="34" cy="21" r="1.4" fill="#ff2545" />
+      </svg>
+      <div class="intro-wordmark">PREM<span>.</span></div>
+      <div class="intro-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Atmospheric Global FX Canvas (particles, silk trail, web shooter bursts) -->
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Film Grain & Vignette Overlays -->
+  <div class="cinema-vignette" aria-hidden="true"></div>
+  <div class="cinema-grain" aria-hidden="true"></div>
+
+  <!-- Navigation Section Transition Web Overlay -->
+  <div id="web-transition" class="web-transition" aria-hidden="true">
+    <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+      <g class="wt-strands" stroke="rgba(218, 232, 255, 0.55)" stroke-width="1.2" fill="none">
+        <line x1="600" y1="350" x2="0" y2="0" />
+        <line x1="600" y1="350" x2="360" y2="0" />
+        <line x1="600" y1="350" x2="840" y2="0" />
+        <line x1="600" y1="350" x2="1200" y2="0" />
+        <line x1="600" y1="350" x2="1200" y2="350" />
+        <line x1="600" y1="350" x2="1200" y2="700" />
+        <line x1="600" y1="350" x2="840" y2="700" />
+        <line x1="600" y1="350" x2="360" y2="700" />
+        <line x1="600" y1="350" x2="0" y2="700" />
+        <line x1="600" y1="350" x2="0" y2="350" />
+      </g>
+      <g class="wt-rings" stroke="rgba(0, 162, 255, 0.45)" stroke-width="1.1" fill="none">
+        <circle cx="600" cy="350" r="95" />
+        <circle cx="600" cy="350" r="210" />
+        <circle cx="600" cy="350" r="350" />
+      </g>
+      <circle class="wt-core" cx="600" cy="350" r="14" fill="rgba(255, 31, 61, 0.65)" />
+    </svg>
+  </div>
+
+  <!-- Custom Robotic Spider Cursor (Desktop fine-pointer only) -->
+  <div id="spider-cursor" class="spider-cursor" aria-hidden="true">
+    <div class="cursor-ring"></div>
+    <svg class="cursor-spider-svg" viewBox="0 0 48 48" width="40" height="40">
+      <defs>
+        <radialGradient id="cursorBodyGrad" cx="50%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#3c4658" />
+          <stop offset="55%" stop-color="#111622" />
+          <stop offset="100%" stop-color="#05070c" />
+        </radialGradient>
+      </defs>
+      <!-- Left Legs -->
+      <g class="cursor-leg leg-l1"><path d="M20 20 L13 13 L8 6" /></g>
+      <g class="cursor-leg leg-l2"><path d="M19 23 L10 20 L4 15" /></g>
+      <g class="cursor-leg leg-l3"><path d="M19 26 L10 29 L4 34" /></g>
+      <g class="cursor-leg leg-l4"><path d="M20 29 L13 36 L10 43" /></g>
+      <!-- Right Legs -->
+      <g class="cursor-leg leg-r1"><path d="M28 20 L35 13 L40 6" /></g>
+      <g class="cursor-leg leg-r2"><path d="M29 23 L38 20 L44 15" /></g>
+      <g class="cursor-leg leg-r3"><path d="M29 26 L38 29 L44 34" /></g>
+      <g class="cursor-leg leg-r4"><path d="M28 29 L35 36 L38 43" /></g>
+      <!-- Metallic Carapace -->
+      <ellipse cx="24" cy="28" rx="5.2" ry="6.4" fill="url(#cursorBodyGrad)" stroke="#627594" stroke-width="0.7" />
+      <ellipse cx="24" cy="19.5" rx="3.8" ry="3.6" fill="url(#cursorBodyGrad)" stroke="#8fa6cc" stroke-width="0.7" />
+      <!-- Red Glowing Core & Eyes -->
+      <path d="M24 24.5 L26 28 L24 31.5 L22 28 Z" fill="#ff2142" class="cursor-core-glow" />
+      <circle cx="22.4" cy="17.8" r="0.95" fill="#ff2949" />
+      <circle cx="25.6" cy="17.8" r="0.95" fill="#ff2949" />
+    </svg>
+  </div>
+
+  <!-- =========================================================
+       HEADER / NAVIGATION
+       ========================================================= -->
+  <header id="site-header" class="site-header">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo web-target" data-nav-link>
+        <svg class="brand-spider" viewBox="0 0 36 36" width="24" height="24" aria-hidden="true">
+          <path
+            d="M18 6 L20.5 11.5 L18 16 L15.5 11.5 Z M18 16 L22 21 L20.5 30 L18 26.8 L15.5 30 L14 21 Z
+               M15 14 L8 9 L4 4 M21 14 L28 9 L32 4
+               M14 17 L6 15 L2 11 M22 17 L30 15 L34 11
+               M14 20 L6 23 L3 29 M22 20 L30 23 L33 29
+               M15 23 L11 29 L10 34 M21 23 L25 29 L26 34"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <circle cx="16.9" cy="12" r="0.9" fill="#ff2142" />
+          <circle cx="19.1" cy="12" r="0.9" fill="#ff2142" />
+        </svg>
+        <span class="brand-text">PREM<span class="brand-dot">.</span></span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle web-target"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#home" class="nav-link active web-target" data-nav-link>HOME</a></li>
+        <li><a href="#about" class="nav-link web-target" data-nav-link>ABOUT</a></li>
+        <li><a href="#experience" class="nav-link web-target" data-nav-link>EXPERIENCE</a></li>
+        <li><a href="#projects" class="nav-link web-target" data-nav-link>PROJECTS</a></li>
+        <li><a href="#skills" class="nav-link web-target" data-nav-link>SKILLS</a></li>
+        <li><a href="#certificates" class="nav-link web-target" data-nav-link>CERTIFICATES</a></li>
+        <li><a href="#education" class="nav-link web-target" data-nav-link>EDUCATION</a></li>
+        <li><a href="#contact" class="nav-link web-target" data-nav-link>CONTACT</a></li>
+      </ul>
+    </nav>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO SECTION — MAIN ATTRACTION
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <!-- Layered Photorealistic NYC Skyline + Fog Parallax -->
+      <div class="hero-bg-layer" id="hero-bg-layer" aria-hidden="true">
+        <img
+          src="assets/nyc-skyline.jpg"
+          alt=""
+          class="hero-skyline-img"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="hero-gradient-scrim"></div>
+        <div class="hero-glow hero-glow-red"></div>
+        <div class="hero-glow hero-glow-blue"></div>
+        <div class="hero-fog fog-one"></div>
+        <div class="hero-fog fog-two"></div>
+        <!-- Subtle Architectural Corner Web -->
+        <svg class="corner-web corner-web-tl" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+          <g stroke="rgba(180,210,255,0.12)" stroke-width="0.9">
+            <line x1="0" y1="0" x2="360" y2="20" />
+            <line x1="0" y1="0" x2="320" y2="120" />
+            <line x1="0" y1="0" x2="250" y2="220" />
+            <line x1="0" y1="0" x2="145" y2="310" />
+            <line x1="0" y1="0" x2="30" y2="360" />
+            <path d="M90 5 Q80 32 62 55 Q37 78 8 92" />
+            <path d="M170 10 Q152 60 118 104 Q70 148 14 176" />
+            <path d="M260 15 Q232 90 180 158 Q108 224 22 268" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Full-height 3D Mechanical Spider Stage (anchored to top ceiling) -->
+      <div class="hero-spider-stage" id="hero-spider-stage" aria-label="Interactive 3D mechanical spider hanging from a web thread">
+        <canvas id="hero-spider-canvas"></canvas>
+        <div class="spider-ambient-halo" aria-hidden="true"></div>
+        <div class="spider-hint" id="spider-hint" aria-hidden="true">
+          <span class="hint-dot"></span>
+          MOVE OR CLICK TO SWING
+        </div>
+        <!-- Graceful fallback shown only if WebGL/Three.js cannot load -->
+        <div id="hero-spider-fallback" class="hero-spider-fallback" hidden aria-hidden="true">
+          <div class="fallback-thread"></div>
+          <svg class="fallback-spider-svg" viewBox="0 0 220 220" width="220" height="220">
+            <g stroke="#8ea4c8" stroke-width="4" stroke-linecap="round" fill="none">
+              <path d="M92 98 L56 64 L32 22" />
+              <path d="M88 108 L42 92 L12 66" />
+              <path d="M88 122 L42 138 L14 166" />
+              <path d="M95 134 L62 174 L46 208" />
+              <path d="M128 98 L164 64 L188 22" />
+              <path d="M132 108 L178 92 L208 66" />
+              <path d="M132 122 L178 138 L206 166" />
+              <path d="M125 134 L158 174 L174 208" />
+            </g>
+            <ellipse cx="110" cy="132" rx="22" ry="30" fill="#101521" stroke="#586986" stroke-width="2" />
+            <ellipse cx="110" cy="94" rx="16" ry="15" fill="#141a28" stroke="#6f84a8" stroke-width="2" />
+            <path d="M110 118 L118 132 L110 146 L102 132 Z" fill="#ff2142" />
+            <circle cx="104" cy="88" r="3.5" fill="#ff2142" />
+            <circle cx="116" cy="88" r="3.5" fill="#ff2142" />
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-left">
+          <div class="hero-eyebrow hero-reveal">
+            <span class="eyebrow-line"></span>
+            <span class="eyebrow-text">HELLO, I'M PREM</span>
+          </div>
+
+          <h1 class="hero-title hero-reveal">
+            <span class="title-line">PREM</span>
+            <span class="title-line title-accent">SATHIYAMOORTHI</span>
+          </h1>
+
+          <p class="hero-role hero-reveal">
+            <span class="role-badge">UI/UX DESIGNER</span>
+            <span class="role-amp">&amp;</span>
+            <span class="role-badge role-blue">WEB DEVELOPER</span>
+          </p>
+
+          <p class="hero-tagline hero-reveal">
+            “Designing Experiences. Building Digital Possibilities.”
+          </p>
+
+          <p class="hero-intro hero-reveal">
+            M.Sc. Computer Science graduate passionate about creative design, modern web technologies and building meaningful digital experiences.
+          </p>
+
+          <div class="hero-actions hero-reveal">
+            <a href="#projects" class="btn btn-primary web-target" data-nav-link>
+              <span>EXPLORE MY WORK</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <button type="button" id="open-resume-btn" class="btn btn-secondary web-target">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>DOWNLOAD RESUME</span>
+            </button>
+          </div>
+
+          <div class="hero-socials hero-reveal">
+            <a
+              href="https://www.linkedin.com/in/prem-subramanian-108b40254"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill web-target"
+              aria-label="Prem Sathiyamoorthi on LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+                <path fill="currentColor" d="M6.94 8.5a1.56 1.56 0 1 1 0-3.12 1.56 1.56 0 0 1 0 3.12zM5.6 18.6V9.77h2.68v8.83H5.6zm4.32 0V9.77h2.57v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.72 0 3.22 1.79 3.22 4.12v4.91h-2.68v-4.35c0-1.04-.02-2.37-1.45-2.37-1.45 0-1.67 1.13-1.67 2.3v4.42H9.92z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a
+              href="mailto:premsubramaniyan1@gmail.com"
+              class="social-pill web-target"
+              aria-label="Email Prem Sathiyamoorthi"
+            >
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm0 1 8 6 8-6" />
+              </svg>
+              <span>premsubramaniyan1@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Spacer column reserving right-side visual frame for the 3D spider -->
+        <div class="hero-right-spacer" aria-hidden="true"></div>
+      </div>
+
+      <a href="#about" class="scroll-cue web-target" data-nav-link aria-label="Scroll to About section">
+        <span class="scroll-cue-label">SCROLL</span>
+        <span class="scroll-cue-line"><span></span></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME SECTION — BEHIND THE MASK
+         ========================================================= -->
+    <section id="about" class="section about-section">
+      <div class="section-bg-web" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">01 // IDENTITY</span>
+          <h2 class="section-title">BEHIND THE <span class="accent-red">MASK</span></h2>
+          <div class="section-divider"><span></span></div>
+        </div>
+
+        <div class="about-grid">
+          <!-- Profile Picture inside Futuristic Red & Blue Frame -->
+          <div class="about-visual reveal-left">
+            <div class="profile-frame-wrap">
+              <!-- Animated Web Around Portrait -->
+              <svg class="portrait-web" viewBox="0 0 440 500" fill="none" aria-hidden="true">
+                <g class="portrait-web-lines" stroke="rgba(165, 200, 255, 0.25)" stroke-width="1">
+                  <line x1="220" y1="250" x2="10" y2="30" />
+                  <line x1="220" y1="250" x2="220" y2="4" />
+                  <line x1="220" y1="250" x2="430" y2="30" />
+                  <line x1="220" y1="250" x2="436" y2="250" />
+                  <line x1="220" y1="250" x2="430" y2="470" />
+                  <line x1="220" y1="250" x2="220" y2="496" />
+                  <line x1="220" y1="250" x2="10" y2="470" />
+                  <line x1="220" y1="250" x2="4" y2="250" />
+                </g>
+                <polygon
+                  points="220,26 408,58 418,250 408,442 220,474 32,442 22,250 32,58"
+                  stroke="rgba(255, 31, 61, 0.35)"
+                  stroke-width="1"
+                  class="portrait-web-ring"
+                />
+                <polygon
+                  points="220,68 370,96 382,250 370,404 220,432 70,404 58,250 70,96"
+                  stroke="rgba(0, 162, 255, 0.32)"
+                  stroke-width="1"
+                  class="portrait-web-ring ring-alt"
+                />
+              </svg>
+
+              <div class="profile-frame tilt-card web-target">
+                <div class="frame-corner tl"></div>
+                <div class="frame-corner tr"></div>
+                <div class="frame-corner bl"></div>
+                <div class="frame-corner br"></div>
+                <div class="profile-img-inner">
+                  <img
+                    src="assets/profile.PNG"
+                    alt="Portrait of Prem Sathiyamoorthi S."
+                    class="profile-photo"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div class="profile-rim-overlay" aria-hidden="true"></div>
+                </div>
+                <div class="profile-tag">
+                  <span class="status-pulse"></span>
+                  <span>PREM SATHIYAMOORTHI S.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio & Verified Highlights -->
+          <div class="about-content reveal-right">
+            <p class="about-lead">
+              I'm Prem Sathiyamoorthi S., an M.Sc. Computer Science graduate interested in UI/UX design, web development and technology. I enjoy exploring creative solutions, learning modern tools and transforming ideas into functional digital experiences.
+            </p>
+
+            <div class="about-info-grid">
+              <article class="glass-card info-card web-target">
+                <div class="info-card-icon red">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                    <path d="M12 3 2 8l10 5 10-5-10-5Zm-7 8v5c0 2 3.1 4 7 4s7-2 7-4v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>Academic Qualification</h3>
+                <p>M.Sc. Computer Science, Vels University, Pallavaram (2026) &middot; B.Sc. Computer Science (2024)</p>
+              </article>
+
+              <article class="glass-card info-card web-target">
+                <div class="info-card-icon blue">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                    <path d="M12 2 15 9l7 1-5 5 1 7-6-3.5L6 22l1-7-5-5 7-1 3-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>Career Interests</h3>
+                <p>UI/UX Design, Web Development, Database Systems &amp; Interactive Digital Product Craft</p>
+              </article>
+
+              <article class="glass-card info-card web-target">
+                <div class="info-card-icon red">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                    <path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>Personal Strengths</h3>
+                <p>Creative problem solving, disciplined martial arts mindset, continuous learning &amp; user empathy</p>
+              </article>
+
+              <article class="glass-card info-card web-target">
+                <div class="info-card-icon blue">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                    <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <h3>Base Location</h3>
+                <p>Chennai, Tamil Nadu, India &middot; Open to Entry-Level UI/UX &amp; Web Opportunities</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE SECTION — MY JOURNEY
+         ========================================================= -->
+    <section id="experience" class="section experience-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">02 // FIELD TRAINING</span>
+          <h2 class="section-title">MY <span class="accent-blue">JOURNEY</span></h2>
+          <div class="section-divider blue"><span></span></div>
+          <p class="section-subtitle">Verified internships and structured technical training milestones.</p>
+        </div>
+
+        <div class="timeline journey-timeline">
+          <div class="timeline-strand" aria-hidden="true">
+            <div class="timeline-strand-fill"></div>
+          </div>
+
+          <article class="timeline-item left reveal-up">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-red">INTERNSHIP</span>
+                <span class="meta-loc">Chennai</span>
+              </div>
+              <h3>Web/App Development Internship</h3>
+              <p class="org-name">Thirumoolar IT Solution, Chennai</p>
+              <p class="card-desc">
+                Practical internship exposure focused on web and application development workflows at Thirumoolar IT Solution.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item right reveal-up">
+            <div class="timeline-node blue">
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-blue">INTERNSHIP</span>
+                <span class="meta-loc">SQL &amp; Databases</span>
+              </div>
+              <h3>SQL Internship</h3>
+              <p class="org-name">Training conducted by Vijay Nehru on Prime Solution</p>
+              <p class="card-desc">
+                Structured SQL internship training covering relational querying and database fundamentals under Vijay Nehru.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item left reveal-up">
+            <div class="timeline-node">
+              <span class="node-core"></span>
+            </div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-ongoing">ONGOING TRAINING</span>
+                <span class="meta-loc">Web Development</span>
+              </div>
+              <h3>Web Development Training</h3>
+              <p class="org-name">Corizo</p>
+              <p class="card-desc">
+                Currently pursuing structured web development training through Corizo (in progress).
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS SECTION — MY MISSIONS
+         ========================================================= -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">03 // PORTFOLIO ARCHIVE</span>
+          <h2 class="section-title">MY <span class="accent-red">MISSIONS</span></h2>
+          <div class="section-divider"><span></span></div>
+          <p class="section-subtitle">
+            Dedicated mission slots reserved for verified projects. Replace the marked placeholders below with your completed case studies and live repository links.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!--
+            PLACEHOLDER PROJECT CARD 01:
+            Replace the preview image, title, description, tech tags, and button URLs
+            with your actual completed project details.
+          -->
+          <article class="project-card glass-card tilt-card web-target reveal-up">
+            <div class="project-preview placeholder-preview">
+              <div class="placeholder-web-grid" aria-hidden="true"></div>
+              <div class="placeholder-center">
+                <span class="slot-code">MISSION SLOT // 01</span>
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+                  <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm4 10 3-3 2 2 3-4 2 5H8Zm1-7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+                <span class="slot-label">Add Project Preview Image</span>
+              </div>
+              <span class="placeholder-badge">EDITABLE PLACEHOLDER</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title Placeholder #1</h3>
+              <p class="project-desc">
+                Replace this text with a concise overview of your project, the problem solved, your role, and key outcomes once ready to publish.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Tech 1</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card web-target" disabled aria-disabled="true">
+                  View Project (Pending URL)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!--
+            PLACEHOLDER PROJECT CARD 02:
+            Replace the preview image, title, description, tech tags, and button URLs
+            with your actual completed project details.
+          -->
+          <article class="project-card glass-card tilt-card web-target reveal-up">
+            <div class="project-preview placeholder-preview blue-tint">
+              <div class="placeholder-web-grid" aria-hidden="true"></div>
+              <div class="placeholder-center">
+                <span class="slot-code">MISSION SLOT // 02</span>
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+                  <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm4 10 3-3 2 2 3-4 2 5H8Zm1-7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+                <span class="slot-label">Add Project Preview Image</span>
+              </div>
+              <span class="placeholder-badge blue">EDITABLE PLACEHOLDER</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title Placeholder #2</h3>
+              <p class="project-desc">
+                Reserved slot for a web development, UI/UX case study, or database project. Add a valid GitHub link only once the repository is live.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Tech 1</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card web-target" disabled aria-disabled="true">
+                  View Project (Pending URL)
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!--
+            PLACEHOLDER PROJECT CARD 03:
+            Replace the preview image, title, description, tech tags, and button URLs
+            with your actual completed project details.
+          -->
+          <article class="project-card glass-card tilt-card web-target reveal-up">
+            <div class="project-preview placeholder-preview">
+              <div class="placeholder-web-grid" aria-hidden="true"></div>
+              <div class="placeholder-center">
+                <span class="slot-code">MISSION SLOT // 03</span>
+                <svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+                  <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Zm4 10 3-3 2 2 3-4 2 5H8Zm1-7a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                </svg>
+                <span class="slot-label">Add Project Preview Image</span>
+              </div>
+              <span class="placeholder-badge">EDITABLE PLACEHOLDER</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Project Title Placeholder #3</h3>
+              <p class="project-desc">
+                Reserved slot for an academic, analytics (e.g., Power BI), or Java/MySQL project. Update image, copy, and live link in <code>index.html</code>.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">Tech 1</span>
+                <span class="tech-tag">Tech 2</span>
+                <span class="tech-tag">Tech 3</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-card web-target" disabled aria-disabled="true">
+                  View Project (Pending URL)
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION — MY SUPERPOWERS
+         ========================================================= -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">04 // ARSENAL</span>
+          <h2 class="section-title">MY <span class="accent-blue">SUPERPOWERS</span></h2>
+          <div class="section-divider blue"><span></span></div>
+          <p class="section-subtitle">
+            Verified technical skills organized by discipline. Additional UI/UX and frontend tools can be added as training milestones are completed.
+          </p>
+        </div>
+
+        <div class="skills-categories">
+          <!-- Programming -->
+          <div class="skill-group glass-card reveal-up">
+            <div class="skill-group-header">
+              <span class="group-dot red"></span>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-items">
+              <article class="skill-card web-target">
+                <div class="skill-icon red">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path d="M9 17c-2 .5-3 1.2-3 2 0 1.4 3 2.5 6.5 2.5S19 20.4 19 19c0-.8-1-1.5-2.5-1.9M8 14c0 1.2 2 2 4.5 2S17 15.2 17 14V9H8v5Zm9-4h1.5a2 2 0 0 1 0 4H17M10 6c0-1 1-1.5 1-2.5M14 6c0-1 1-1.5 1-2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Java</h4>
+                  <span class="skill-tag">Core Language</span>
+                </div>
+                <div class="skill-pulse-bar" aria-hidden="true"><span></span></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Database Management -->
+          <div class="skill-group glass-card reveal-up">
+            <div class="skill-group-header">
+              <span class="group-dot blue"></span>
+              <h3>Database Management</h3>
+            </div>
+            <div class="skill-items">
+              <article class="skill-card web-target">
+                <div class="skill-icon blue">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <ellipse cx="12" cy="5.5" rx="7.5" ry="3" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    <path d="M4.5 5.5v13c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-13M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3" fill="none" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>MySQL</h4>
+                  <span class="skill-tag">Relational SQL</span>
+                </div>
+                <div class="skill-pulse-bar blue" aria-hidden="true"><span></span></div>
+              </article>
+
+              <article class="skill-card web-target">
+                <div class="skill-icon blue">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <rect x="3" y="4" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    <rect x="3" y="14" width="18" height="6" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7" />
+                    <circle cx="7" cy="7" r="1" fill="currentColor" />
+                    <circle cx="7" cy="17" r="1" fill="currentColor" />
+                    <path d="M12 10v4" stroke="currentColor" stroke-width="1.7" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>DBMS</h4>
+                  <span class="skill-tag">Database Systems</span>
+                </div>
+                <div class="skill-pulse-bar blue" aria-hidden="true"><span></span></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Web Development -->
+          <div class="skill-group glass-card reveal-up">
+            <div class="skill-group-header">
+              <span class="group-dot red"></span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-items">
+              <article class="skill-card web-target">
+                <div class="skill-icon red">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path d="m4 3 1.5 16L12 21l6.5-2L20 3H4Zm4 5h8l-.3 3H8.5l.3 3 3.2 1 3.2-1 .2-1.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>HTML</h4>
+                  <span class="skill-tag">Web Markup</span>
+                </div>
+                <div class="skill-pulse-bar" aria-hidden="true"><span></span></div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Data Visualization -->
+          <div class="skill-group glass-card reveal-up">
+            <div class="skill-group-header">
+              <span class="group-dot blue"></span>
+              <h3>Data Visualization</h3>
+            </div>
+            <div class="skill-items">
+              <article class="skill-card web-target">
+                <div class="skill-icon blue">
+                  <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path d="M5 20v-6m5 6V9m5 11v-4m4 4V4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    <path d="M3 20h18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Power BI</h4>
+                  <span class="skill-tag">Dashboards &amp; BI</span>
+                </div>
+                <div class="skill-pulse-bar blue" aria-hidden="true"><span></span></div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATES & ACHIEVEMENTS
+         ========================================================= -->
+    <section id="certificates" class="section certificates-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">05 // COMMENDATIONS</span>
+          <h2 class="section-title">MY <span class="accent-red">ACHIEVEMENTS</span></h2>
+          <div class="section-divider"><span></span></div>
+          <p class="section-subtitle">Certifications, ongoing technical training, and notable martial arts &amp; yoga achievements.</p>
+        </div>
+
+        <div class="certificates-grid">
+          <article class="cert-card glass-card web-target reveal-up" data-cert-title="SQL Internship Certification" data-cert-issuer="Prime Solution (Training conducted by Vijay Nehru)" data-cert-status="Certified">
+            <div class="cert-preview">
+              <div class="cert-preview-pattern" aria-hidden="true"></div>
+              <span class="cert-preview-label">Certificate Document Placeholder</span>
+              <span class="cert-status-pill">CERTIFIED</span>
+            </div>
+            <div class="cert-body">
+              <h3>SQL Internship Certification</h3>
+              <p class="cert-issuer">Prime Solution &middot; Training by Vijay Nehru</p>
+              <button type="button" class="btn-card cert-view-btn web-target">View Certificate</button>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card ongoing-card web-target reveal-up" data-cert-title="Web Development Training" data-cert-issuer="Corizo" data-cert-status="Ongoing Training (In Progress)">
+            <div class="cert-preview blue">
+              <div class="cert-preview-pattern" aria-hidden="true"></div>
+              <span class="cert-preview-label">Training In Progress — Document Pending</span>
+              <span class="cert-status-pill ongoing">ONGOING</span>
+            </div>
+            <div class="cert-body">
+              <h3>Web Development Training</h3>
+              <p class="cert-issuer">Corizo &middot; Currently Ongoing</p>
+              <button type="button" class="btn-card cert-view-btn web-target">Training Details</button>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card web-target reveal-up" data-cert-title="Shotokan Association India" data-cert-issuer="Shotokan Association India" data-cert-status="Achievement / Certification">
+            <div class="cert-preview">
+              <div class="cert-preview-pattern" aria-hidden="true"></div>
+              <span class="cert-preview-label">Certificate Document Placeholder</span>
+              <span class="cert-status-pill">CERTIFIED</span>
+            </div>
+            <div class="cert-body">
+              <h3>Shotokan Association India</h3>
+              <p class="cert-issuer">Martial Arts Recognition</p>
+              <button type="button" class="btn-card cert-view-btn web-target">View Certificate</button>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card web-target reveal-up" data-cert-title="Yoga World Records Certification" data-cert-issuer="Conducted by Maragatham Yogalayam" data-cert-status="World Record Certification">
+            <div class="cert-preview blue">
+              <div class="cert-preview-pattern" aria-hidden="true"></div>
+              <span class="cert-preview-label">Certificate Document Placeholder</span>
+              <span class="cert-status-pill blue">RECORD</span>
+            </div>
+            <div class="cert-body">
+              <h3>Yoga World Records Certification</h3>
+              <p class="cert-issuer">Conducted by Maragatham Yogalayam</p>
+              <button type="button" class="btn-card cert-view-btn web-target">View Certificate</button>
+            </div>
+          </article>
+
+          <article class="cert-card glass-card web-target reveal-up" data-cert-title="South India Karate Tournament Certification" data-cert-issuer="Conducted by Traditional Shotokan Association India" data-cert-status="Tournament Certification">
+            <div class="cert-preview">
+              <div class="cert-preview-pattern" aria-hidden="true"></div>
+              <span class="cert-preview-label">Certificate Document Placeholder</span>
+              <span class="cert-status-pill">TOURNAMENT</span>
+            </div>
+            <div class="cert-body">
+              <h3>South India Karate Tournament</h3>
+              <p class="cert-issuer">Traditional Shotokan Association India</p>
+              <button type="button" class="btn-card cert-view-btn web-target">View Certificate</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION — MY TRAINING GROUND
+         ========================================================= -->
+    <section id="education" class="section education-section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">06 // ORIGIN STORY</span>
+          <h2 class="section-title">MY <span class="accent-blue">TRAINING GROUND</span></h2>
+          <div class="section-divider blue"><span></span></div>
+        </div>
+
+        <div class="timeline edu-timeline">
+          <div class="timeline-strand" aria-hidden="true">
+            <div class="timeline-strand-fill"></div>
+          </div>
+
+          <article class="timeline-item left reveal-up">
+            <div class="timeline-node"><span class="node-core"></span></div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-red">2026</span>
+                <span class="score-pill">CGPA: 6.70</span>
+              </div>
+              <h3>M.Sc. Computer Science</h3>
+              <p class="org-name">Vels University, Pallavaram</p>
+            </div>
+          </article>
+
+          <article class="timeline-item right reveal-up">
+            <div class="timeline-node blue"><span class="node-core"></span></div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-blue">2024</span>
+                <span class="score-pill blue">CGPA: 6.50</span>
+              </div>
+              <h3>B.Sc. Computer Science</h3>
+              <p class="org-name">Vels University, Pallavaram</p>
+            </div>
+          </article>
+
+          <article class="timeline-item left reveal-up">
+            <div class="timeline-node"><span class="node-core"></span></div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-red">2021</span>
+                <span class="score-pill">88%</span>
+              </div>
+              <h3>Higher Secondary (HSC)</h3>
+              <p class="org-name">Annai Abirami Matriculation HSS</p>
+            </div>
+          </article>
+
+          <article class="timeline-item right reveal-up">
+            <div class="timeline-node blue"><span class="node-core"></span></div>
+            <div class="timeline-card glass-card tilt-card web-target">
+              <div class="card-meta">
+                <span class="badge badge-blue">2019</span>
+                <span class="score-pill blue">74%</span>
+              </div>
+              <h3>Secondary (SSLC)</h3>
+              <p class="org-name">Annai Abirami Matriculation HSS</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION — NIGHTTIME NYC ROOFTOP
+         ========================================================= -->
+    <section id="contact" class="section contact-section">
+      <div class="contact-bg-layer" aria-hidden="true">
+        <img
+          src="assets/nyc-rooftop.jpg"
+          alt=""
+          class="contact-rooftop-img"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="contact-scrim"></div>
+      </div>
+
+      <div class="container contact-container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">07 // SEND A SIGNAL</span>
+          <h2 class="section-title contact-heading">
+            YOUR FRIENDLY NEIGHBOURHOOD <span class="accent-red">DESIGNER</span>
+          </h2>
+          <div class="section-divider"><span></span></div>
+          <p class="section-subtitle">“Have an idea? Let's bring it to life.”</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card reveal-left">
+            <h3>Direct Signal</h3>
+            <p class="contact-info-note">
+              Reach out directly via email, phone, or LinkedIn for design collaborations, internships, or web development roles.
+            </p>
+
+            <ul class="contact-details">
+              <li>
+                <span class="detail-icon red">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                    <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Name</span>
+                  <strong>Prem Sathiyamoorthi S.</strong>
+                </div>
+              </li>
+
+              <li>
+                <span class="detail-icon blue">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                    <path d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm0 1 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Email</span>
+                  <a href="mailto:premsubramaniyan1@gmail.com" class="web-target">premsubramaniyan1@gmail.com</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="detail-icon red">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                    <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">Phone</span>
+                  <a href="tel:9698548696" class="web-target">9698548696</a>
+                </div>
+              </li>
+
+              <li>
+                <span class="detail-icon blue">
+                  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                    <path fill="currentColor" d="M6.94 8.5a1.56 1.56 0 1 1 0-3.12 1.56 1.56 0 0 1 0 3.12zM5.6 18.6V9.77h2.68v8.83H5.6zm4.32 0V9.77h2.57v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.72 0 3.22 1.79 3.22 4.12v4.91h-2.68v-4.35c0-1.04-.02-2.37-1.45-2.37-1.45 0-1.67 1.13-1.67 2.3v4.42H9.92z" />
+                  </svg>
+                </span>
+                <div>
+                  <span class="detail-label">LinkedIn</span>
+                  <a
+                    href="https://www.linkedin.com/in/prem-subramanian-108b40254"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="web-target"
+                  >
+                    linkedin.com/in/prem-subramanian-108b40254
+                  </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Form (Add data-form-endpoint="https://..." when connecting a real backend) -->
+          <form
+            id="contact-form"
+            class="contact-form glass-card reveal-right"
+            data-form-endpoint=""
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your full name" required autocomplete="name" />
+                <span class="field-error" id="err-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" id="err-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" name="subject" placeholder="What is this about?" required />
+              <span class="field-error" id="err-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your idea or opportunity..." required></textarea>
+              <span class="field-error" id="err-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit web-target">
+              <span>SEND MESSAGE</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+            <p class="form-honesty-note">
+              Note: No backend email service is connected yet. Submitting validates your message and opens your default mail client pre-filled to <strong>premsubramaniyan1@gmail.com</strong>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <!-- Small Hanging Animated Spider -->
+    <div class="footer-spider-wrap web-target" aria-hidden="true">
+      <div class="footer-thread"></div>
+      <svg class="footer-spider" viewBox="0 0 48 48" width="38" height="38">
+        <g stroke="#92a8cc" stroke-width="1.6" stroke-linecap="round" fill="none">
+          <path d="M20 20 L12 12 L8 5" />
+          <path d="M19 23 L10 20 L4 15" />
+          <path d="M19 26 L10 29 L5 36" />
+          <path d="M20 29 L13 37 L11 44" />
+          <path d="M28 20 L36 12 L40 5" />
+          <path d="M29 23 L38 20 L44 15" />
+          <path d="M29 26 L38 29 L43 36" />
+          <path d="M28 29 L35 37 L37 44" />
+        </g>
+        <ellipse cx="24" cy="28" rx="5.5" ry="6.8" fill="#0d1320" stroke="#627594" stroke-width="0.9" />
+        <ellipse cx="24" cy="19.5" rx="3.8" ry="3.5" fill="#121a2b" stroke="#859ec4" stroke-width="0.9" />
+        <path d="M24 24.5 L26 28 L24 31.5 L22 28 Z" fill="#ff2142" />
+        <circle cx="22.4" cy="17.9" r="1" fill="#ff2a4a" />
+        <circle cx="25.6" cy="17.9" r="1" fill="#ff2a4a" />
+      </svg>
+    </div>
+
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">PREM<span>.</span> &copy; 2026</span>
+        <p class="footer-quote">“With great design comes great experience.”</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home" data-nav-link class="web-target">Home</a>
+        <a href="#about" data-nav-link class="web-target">About</a>
+        <a href="#experience" data-nav-link class="web-target">Experience</a>
+        <a href="#projects" data-nav-link class="web-target">Projects</a>
+        <a href="#skills" data-nav-link class="web-target">Skills</a>
+        <a href="#certificates" data-nav-link class="web-target">Certificates</a>
+        <a href="#education" data-nav-link class="web-target">Education</a>
+        <a href="#contact" data-nav-link class="web-target">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a
+          href="https://www.linkedin.com/in/prem-subramanian-108b40254"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-social-btn web-target"
+          aria-label="LinkedIn"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="currentColor" d="M6.94 8.5a1.56 1.56 0 1 1 0-3.12 1.56 1.56 0 0 1 0 3.12zM5.6 18.6V9.77h2.68v8.83H5.6zm4.32 0V9.77h2.57v1.2h.04c.36-.68 1.24-1.4 2.55-1.4 2.72 0 3.22 1.79 3.22 4.12v4.91h-2.68v-4.35c0-1.04-.02-2.37-1.45-2.37-1.45 0-1.67 1.13-1.67 2.3v4.42H9.92z" />
+          </svg>
+        </a>
+        <a
+          href="mailto:premsubramaniyan1@gmail.com"
+          class="footer-social-btn web-target"
+          aria-label="Email"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm0 1 8 6 8-6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODALS (Resume Summary & Certificate Preview)
+       ========================================================= -->
+  <div id="info-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog glass-card">
+      <button type="button" class="modal-close web-target" id="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </button>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Libraries: Three.js (r128) & GSAP (3.12.5) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
